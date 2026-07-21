@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مركز الدكتورة سعاد أبو عزب للأسنان والزراعة | الجبيهة، عمّان</title>
+<meta name="description" content="مركز الدكتورة سعاد أبو عزب لطب الأسنان والزراعة في الجبيهة، عمّان — زراعة وتقويم وتجميل الأسنان، تعقيم صارم وخطة علاج واضحة. احجز موعدك عبر واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelain:#F5F2EA;
+  --porcelain-2:#EFEBE0;
+  --sage:#E3EAE1;
+  --pine:#1E3A31;
+  --pine-2:#2A4C40;
+  --brass:#A98A57;
+  --brass-soft:#C9AE7E;
+  --rose:#C68670;
+  --rose-soft:#E8D2C7;
+  --ink:#22302A;
+  --ink-soft:#5A6660;
+  --line:rgba(30,58,49,.14);
+  --shadow:0 18px 50px -24px rgba(30,58,49,.45);
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Tajawal",system-ui,sans-serif;
+  background:var(--porcelain);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,.display{font-family:"El Messiri","Tajawal",serif;line-height:1.2;font-weight:600}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+section{scroll-margin-top:84px}
+.wrap{width:100%;max-width:1160px;margin-inline:auto;padding-inline:clamp(20px,5vw,44px)}
+
+/* ---------- Eyebrow + smile-arc heading device ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.82rem;font-weight:700;letter-spacing:.04em;
+  color:var(--brass);text-transform:none;margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--brass)}
+.arc{display:block;width:64px;height:14px;margin-top:14px}
+.arc path{fill:none;stroke:var(--brass);stroke-width:2.4;stroke-linecap:round}
+.section-title{font-size:clamp(1.7rem,4.6vw,2.7rem);color:var(--pine)}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,2.4vw,1.12rem);max-width:56ch}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 26px;border-radius:999px;
+  font-family:"Tajawal";font-weight:700;font-size:1rem;cursor:pointer;
+  border:1.5px solid transparent;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
+  will-change:transform;
+}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--pine);color:#F7F5EE;box-shadow:0 14px 30px -14px rgba(30,58,49,.7)}
+.btn-primary:hover{background:var(--pine-2);transform:translateY(-2px);box-shadow:0 20px 38px -14px rgba(30,58,49,.75)}
+.btn-wa{background:#1FA855;color:#fff;box-shadow:0 14px 30px -14px rgba(31,168,85,.7)}
+.btn-wa:hover{background:#188f48;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--pine);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--pine);transform:translateY(-2px)}
+
+/* ---------- Header ---------- */
+.header{position:sticky;top:0;z-index:60;transition:background .35s ease,box-shadow .35s ease,padding .35s ease;padding:14px 0}
+.header.scrolled{background:rgba(245,242,234,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:44px;height:44px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt b{font-family:"El Messiri";font-weight:700;font-size:1.12rem;color:var(--pine);letter-spacing:.01em}
+.brand-txt span{font-size:.68rem;color:var(--brass);font-weight:500;letter-spacing:.14em}
+.nav-links{display:none;align-items:center;gap:30px}
+.nav-links a{font-size:.98rem;color:var(--ink-soft);font-weight:500;position:relative;padding:6px 0;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;bottom:0;right:0;width:0;height:2px;background:var(--brass);transition:width .28s ease}
+.nav-links a:hover{color:var(--pine)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:none}
+.menu-btn{display:inline-flex;background:none;border:1.5px solid var(--line);border-radius:12px;width:48px;height:48px;align-items:center;justify-content:center;cursor:pointer;color:var(--pine)}
+.menu-btn svg{width:22px;height:22px}
+@media(min-width:940px){
+  .nav-links{display:flex}
+  .nav-cta{display:inline-flex}
+  .menu-btn{display:none}
+}
+/* mobile menu */
+.mobile-menu{display:none;flex-direction:column;gap:4px;margin-top:14px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:12px 10px;border-radius:10px;font-weight:500;color:var(--ink);min-height:44px;display:flex;align-items:center}
+.mobile-menu a:active{background:var(--sage)}
+.mobile-menu .btn{margin-top:8px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding:clamp(26px,6vw,60px) 0 clamp(40px,7vw,72px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+   radial-gradient(120% 90% at 90% 0%,var(--sage) 0%,transparent 55%),
+   radial-gradient(90% 70% at 0% 100%,rgba(198,134,112,.10) 0%,transparent 55%);
+   z-index:-1}
+.hero-grid{display:grid;gap:clamp(28px,5vw,46px);align-items:center}
+.rating-chip{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:7px 15px;font-size:.9rem;font-weight:500;box-shadow:0 8px 22px -14px rgba(30,58,49,.4)}
+.rating-chip b{color:var(--pine);font-weight:700}
+.stars{color:var(--brass);letter-spacing:1px;font-size:.95rem}
+.hero h1{font-size:clamp(2.1rem,7.5vw,4rem);color:var(--pine);margin:20px 0 18px;font-weight:700}
+.hero h1 .accent{color:var(--rose)}
+.hero p.sub{font-size:clamp(1.02rem,2.6vw,1.2rem);color:var(--ink-soft);max-width:52ch;margin-bottom:28px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-media{position:relative}
+.arch-frame{
+  position:relative;border-radius:260px 260px 22px 22px;overflow:hidden;
+  box-shadow:var(--shadow);border:6px solid #fff;aspect-ratio:4/4.1;
+}
+.arch-frame img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.arch-frame::after{content:"";position:absolute;inset:0;border-radius:inherit;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);pointer-events:none}
+.float-card{
+  position:absolute;bottom:18px;inset-inline-start:-8px;background:#fff;border-radius:16px;
+  padding:14px 18px;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;align-items:center;gap:12px
+}
+.float-card .dot{width:10px;height:10px;border-radius:50%;background:#1FA855;box-shadow:0 0 0 4px rgba(31,168,85,.18)}
+.float-card small{display:block;color:var(--ink-soft);font-size:.74rem;line-height:1.4}
+.float-card b{color:var(--pine);font-size:.98rem;font-family:"El Messiri"}
+@media(min-width:860px){
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .hero-media{order:2}
+}
+
+/* ---------- Trust strip ---------- */
+.trust{background:var(--pine);color:#EAF0EA}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.12)}
+.trust-cell{background:var(--pine);padding:26px 18px;text-align:center}
+.trust-cell b{display:block;font-family:"El Messiri";font-size:clamp(1.5rem,5vw,2rem);color:#fff;font-weight:700}
+.trust-cell span{font-size:.86rem;color:var(--brass-soft);font-weight:500}
+@media(min-width:760px){.trust-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- Generic section ---------- */
+.section{padding:clamp(52px,9vw,96px) 0}
+.section-head{max-width:640px;margin-bottom:clamp(32px,5vw,52px)}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;gap:clamp(28px,5vw,50px);align-items:center}
+.about-media .arch-frame{border-radius:22px;aspect-ratio:5/4}
+.about-media .arch-frame img{object-position:center}
+.values{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.value-chip{display:inline-flex;align-items:center;gap:8px;background:var(--sage);color:var(--pine);
+  border-radius:999px;padding:9px 16px;font-size:.9rem;font-weight:500}
+.value-chip svg{width:16px;height:16px;color:var(--brass)}
+@media(min-width:860px){.about-grid{grid-template-columns:.9fr 1.1fr}}
+
+/* ---------- Services ---------- */
+.services{background:linear-gradient(180deg,var(--porcelain) 0%,var(--porcelain-2) 100%)}
+.svc-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:620px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;
+  position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.svc-card::before{content:"";position:absolute;top:0;inset-inline-end:0;width:100%;height:3px;
+  background:linear-gradient(90deg,var(--brass),var(--rose));transform:scaleX(0);transform-origin:right;transition:transform .35s ease}
+.svc-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:transparent}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-icon{width:52px;height:52px;border-radius:14px;background:var(--sage);display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:background .3s}
+.svc-icon svg{width:26px;height:26px;color:var(--pine);stroke-width:1.6}
+.svc-card:hover .svc-icon{background:var(--rose-soft)}
+.svc-card h3{font-size:1.18rem;color:var(--pine);margin-bottom:8px}
+.svc-card p{font-size:.95rem;color:var(--ink-soft);line-height:1.7}
+
+/* ---------- Gallery ---------- */
+.gal-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:640px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+.gal-item{position:relative;overflow:hidden;border-radius:var(--radius);aspect-ratio:4/3;box-shadow:var(--shadow);border:1px solid var(--line)}
+.gal-item.tall{grid-row:span 2;aspect-ratio:auto}
+@media(min-width:640px){.gal-item.tall{aspect-ratio:auto;min-height:100%}}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.gal-item:hover img{transform:scale(1.07)}
+.gal-item figcaption{position:absolute;inset-inline:0;bottom:0;padding:22px 18px 14px;color:#fff;font-weight:500;
+  background:linear-gradient(0deg,rgba(30,58,49,.72),transparent);font-size:.92rem;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+.gal-item:hover figcaption{opacity:1;transform:none}
+
+/* ---------- Hours + Location ---------- */
+.hl-grid{display:grid;gap:24px}
+@media(min-width:880px){.hl-grid{grid-template-columns:.85fr 1.15fr}}
+.hours-card{background:var(--pine);color:#EAF0EA;border-radius:var(--radius);padding:clamp(28px,4vw,40px);position:relative;overflow:hidden}
+.hours-card::after{content:"";position:absolute;bottom:-40px;inset-inline-start:-40px;width:160px;height:160px;border-radius:50%;background:rgba(201,174,126,.14)}
+.hours-card h3{color:#fff;font-size:1.5rem;margin-bottom:6px}
+.hours-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.hours-row:last-of-type{border-bottom:none}
+.hours-row span{color:var(--brass-soft)}
+.hours-row b{font-family:"El Messiri";font-size:1.15rem;color:#fff;font-weight:600;direction:rtl}
+.addr{display:flex;gap:12px;margin-top:24px;font-size:.96rem;color:#DCE5DC}
+.addr svg{width:22px;height:22px;color:var(--brass-soft);flex:none;margin-top:2px}
+.map-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+.map-card iframe{width:100%;height:340px;border:0;display:block;filter:saturate(.92)}
+.map-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 18px}
+.map-foot p{font-size:.9rem;color:var(--ink-soft);font-weight:500}
+
+/* ---------- Contact / CTA ---------- */
+.contact{background:linear-gradient(150deg,var(--pine) 0%,#16302A 100%);color:#EAF0EA;text-align:center;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;top:-80px;inset-inline-end:-60px;width:280px;height:280px;border-radius:50%;background:rgba(201,174,126,.10)}
+.contact::after{content:"";position:absolute;bottom:-100px;inset-inline-start:-80px;width:320px;height:320px;border-radius:50%;background:rgba(198,134,112,.10)}
+.contact .inner{position:relative;z-index:2;max-width:640px;margin-inline:auto}
+.contact .eyebrow{color:var(--brass-soft)}
+.contact .eyebrow::before{background:var(--brass-soft)}
+.contact h2{font-size:clamp(1.9rem,5.5vw,3rem);color:#fff;margin-bottom:16px}
+.contact p{color:#CBD8CD;font-size:1.08rem;margin-bottom:30px}
+.contact-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.contact .btn-ghost{color:#F2F5EF;border-color:rgba(255,255,255,.28)}
+.contact .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.phone-line{margin-top:26px;font-size:1.05rem;color:#DCE5DC;direction:ltr}
+.phone-line a{font-family:"El Messiri";color:#fff;font-weight:600;font-size:1.2rem}
+
+/* ---------- Footer ---------- */
+.footer{background:#16281F;color:#B9C7BC;padding:52px 0 30px}
+.footer-top{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer .brand-txt b{color:#fff}
+.footer-nav{display:flex;flex-wrap:wrap;gap:18px}
+.footer-nav a{color:#B9C7BC;font-size:.95rem;transition:color .2s}
+.footer-nav a:hover{color:#fff}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:24px;font-size:.86rem}
+.footer-bottom a{color:var(--brass-soft);font-weight:500}
+.footer-bottom a:hover{text-decoration:underline}
+
+/* WhatsApp floating */
+.wa-float{position:fixed;bottom:20px;inset-inline-start:20px;z-index:70;width:58px;height:58px;border-radius:50%;
+  background:#1FA855;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -8px rgba(31,168,85,.6);
+  transition:transform .25s ease}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+/* ---------- Reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+/* hero entrance */
+.he{opacity:0;transform:translateY(22px);animation:heIn .9s cubic-bezier(.2,.7,.2,1) forwards}
+.he.h2{animation-delay:.12s}.he.h3{animation-delay:.24s}.he.h4{animation-delay:.36s}.he.h5{animation-delay:.5s}
+@keyframes heIn{to{opacity:1;transform:none}}
+
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto !important}
+  .reveal,.he{opacity:1 !important;transform:none !important;animation:none !important;transition:none !important}
+  .gal-item img,.btn,.svc-card,.wa-float{transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="مركز الدكتورة سعاد أبو عزب">
+      <svg class="brand-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+        <circle cx="22" cy="22" r="21" stroke="#A98A57" stroke-width="1.4"/>
+        <path d="M22 11c-4.2 0-7 2.6-7 6.4 0 2.2 1 4 1.7 6.6.5 1.9.6 4.4 1.2 6.4.4 1.3.9 2.2 1.7 2.2.9 0 1-1.3 1.2-2.8.2-1.3.5-2.2 1.2-2.2s1 .9 1.2 2.2c.2 1.5.3 2.8 1.2 2.8.8 0 1.3-.9 1.7-2.2.6-2 .7-4.5 1.2-6.4.7-2.6 1.7-4.4 1.7-6.6 0-3.8-2.8-6.4-7-6.4Z" fill="#1E3A31"/>
+        <path d="M13 15c2-2.4 5.2-3.6 9-3.6s7 1.2 9 3.6" stroke="#A98A57" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt">
+        <b>د. سعاد أبو عزب</b>
+        <span>الأسنان والزراعة</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="التنقل">
+      <a href="#about">عن المركز</a>
+      <a href="#services">الخدمات</a>
+      <a href="#gallery">معرض الصور</a>
+      <a href="#location">الموقع والأوقات</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="https://wa.me/962797655520" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.4-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+      احجز موعدك
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="wrap"><div class="mobile-menu" id="mobileMenu">
+    <a href="#about">عن المركز</a>
+    <a href="#services">الخدمات</a>
+    <a href="#gallery">معرض الصور</a>
+    <a href="#location">الموقع والأوقات</a>
+    <a href="#contact">تواصل معنا</a>
+    <a class="btn btn-wa" href="https://wa.me/962797655520" target="_blank" rel="noopener">احجز موعدك عبر واتساب</a>
+  </div></div>
+</header>
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="rating-chip he"><span class="stars">★★★★★</span> <b>٤٫٥</b> تقييم على جوجل</span>
+      <h1 class="he h2">ابتسامةٌ تليقُ بك، <span class="accent">برعايةٍ نثق بها</span></h1>
+      <p class="sub he h3">مركز الدكتورة سعاد أبو عزب لطب الأسنان والزراعة في الجبيهة — تشخيصٌ دقيق، تعقيمٌ صارم، وخطةُ علاجٍ واضحة من أوّل زيارة.</p>
+      <div class="hero-cta he h4">
+        <a class="btn btn-wa" href="https://wa.me/962797655520" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.4-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+          احجز موعدك عبر واتساب
+        </a>
+        <a class="btn btn-ghost" href="tel:+962797655520">اتصل بنا</a>
+      </div>
+    </div>
+    <div class="hero-media he h5">
+      <div class="arch-frame">
+        <img src="assets/doctor.jpg" alt="الدكتورة سعاد أبو عزب في المركز" width="925" height="914" fetchpriority="high">
+      </div>
+      <div class="float-card">
+        <span class="dot"></span>
+        <div><b>مفتوح اليوم</b><small>يوميًا ٩:٠٠ ص – ٧:٠٠ م</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust-grid reveal">
+      <div class="trust-cell"><b>٤٫٥</b><span>تقييم جوجل</span></div>
+      <div class="trust-cell"><b>٩–٧</b><span>يوميًا بلا استثناء</span></div>
+      <div class="trust-cell"><b>زراعة</b><span>وتقويم وتجميل</span></div>
+      <div class="trust-cell"><b>تعقيم</b><span>بروتوكول صارم</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <div class="arch-frame">
+        <img src="assets/reception.jpg" alt="استقبال مركز الدكتورة سعاد أبو عزب للأسنان" width="1100" height="825" loading="lazy">
+      </div>
+    </div>
+    <div class="about-copy reveal d1">
+      <span class="eyebrow">عن المركز</span>
+      <h2 class="section-title">علاجٌ يبدأ بالإصغاء إليك</h2>
+      <svg class="arc" viewBox="0 0 64 14" aria-hidden="true"><path d="M2 12C14 3 50 3 62 12"/></svg>
+      <p class="lead" style="margin-top:20px">
+        في مركز الدكتورة سعاد أبو عزب للأسنان والزراعة، نؤمن أن العلاج الجيد يبدأ بالإصغاء. نمنحك وقتنا لفهم حالتك، ونشرح لك الخيارات بوضوح قبل أن نبدأ — من التنظيف الروتيني إلى زراعة الأسنان وابتسامة هوليوود. عيادةٌ مجهّزة بأحدث الأجهزة، بيئةٌ هادئة، وبروتوكول تعقيمٍ صارم يمنحك راحة البال.
+      </p>
+      <div class="values">
+        <span class="value-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>إصغاءٌ قبل العلاج</span>
+        <span class="value-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>أحدث الأجهزة</span>
+        <span class="value-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>تعقيمٌ صارم</span>
+        <span class="value-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>خطة علاج واضحة</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">خدماتنا</span>
+      <h2 class="section-title">عناية شاملة بأسنانك تحت سقفٍ واحد</h2>
+      <svg class="arc" viewBox="0 0 64 14" aria-hidden="true"><path d="M2 12C14 3 50 3 62 12"/></svg>
+    </div>
+    <div class="svc-grid">
+      <article class="svc-card reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3v18M8 8h8M7 21h10a2 2 0 0 0 2-2l1-9H4l1 9a2 2 0 0 0 2 2Z"/></svg></div>
+        <h3>زراعة الأسنان</h3>
+        <p>تعويض الأسنان المفقودة بزراعاتٍ ثابتة تدوم طويلًا وتعيد شكل ابتسامتك ووظيفتها.</p>
+      </article>
+      <article class="svc-card reveal d1">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="m12 3 2.3 4.6 5.1.7-3.7 3.6.9 5.1L12 14.8 7.4 17l.9-5.1-3.7-3.6 5.1-.7L12 3Z"/></svg></div>
+        <h3>تجميل الأسنان وابتسامة هوليوود</h3>
+        <p>فينير وعدسات لاصقة لابتسامةٍ متناسقة وطبيعية تليق بملامحك.</p>
+      </article>
+      <article class="svc-card reveal d2">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 9h16M4 9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3M6 9v2m4-2v2m4-2v2m4-2v2M5 13h14l-1 6H6l-1-6Z"/></svg></div>
+        <h3>تقويم الأسنان</h3>
+        <p>تقويمٌ معدني وشفاف لاصطفافٍ مثالي للأسنان في مختلف الأعمار.</p>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 6s.5 9-1.5 9-1.3-4-2.5-4-.5 4-2.5 4S8 16 8 13s-1-4-1-6a5 5 0 0 1 5-5Z"/><path d="M15 6a3 3 0 0 0-3-2"/></svg></div>
+        <h3>تبييض الأسنان</h3>
+        <p>تبييضٌ آمن بنتائج واضحة في جلسةٍ واحدة، دون إضرارٍ بمينا الأسنان.</p>
+      </article>
+      <article class="svc-card reveal d1">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 6s.5 9-1.5 9-1.3-4-2.5-4-.5 4-2.5 4S8 16 8 13s-1-4-1-6a5 5 0 0 1 5-5Z"/><path d="M12 8v6M9.5 11h5"/></svg></div>
+        <h3>علاج العصب (اللبّية)</h3>
+        <p>إنقاذ السن المتضرر وتخفيف الألم بدقة، للحفاظ على أسنانك الطبيعية.</p>
+      </article>
+      <article class="svc-card reveal d2">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3-1 6s.5 9-1.5 9-1.3-4-2.5-4-.5 4-2.5 4S8 16 8 13s-1-4-1-6a5 5 0 0 1 5-5Z"/><circle cx="12" cy="9" r="1.4"/></svg></div>
+        <h3>الحشوات التجميلية</h3>
+        <p>حشواتٌ بلون السن تعالج التسوّس وتحافظ على مظهرك الطبيعي.</p>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 10h14l-1.2 8.4A2 2 0 0 1 15.8 20H8.2a2 2 0 0 1-2-1.6L5 10Z"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>التركيبات والتيجان</h3>
+        <p>تيجانٌ وجسور بخاماتٍ متينة تعيد للسن وظيفته وشكله الجمالي.</p>
+      </article>
+      <article class="svc-card reveal d1">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 21s-7-4.4-7-9.5A3.5 3.5 0 0 1 12 9a3.5 3.5 0 0 1 7 2.5C19 16.6 12 21 12 21Z"/></svg></div>
+        <h3>طب أسنان الأطفال</h3>
+        <p>عنايةٌ لطيفة تجعل زيارة الطفل تجربةً مريحة تبني عادات صحية مبكرة.</p>
+      </article>
+      <article class="svc-card reveal d2">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3c3 3 6 5 6 9a6 6 0 0 1-12 0c0-4 3-6 6-9Z"/><path d="M9 13a3 3 0 0 0 3 3"/></svg></div>
+        <h3>تنظيف اللثة والعناية بها</h3>
+        <p>تنظيفٌ عميق ووقايةٌ من التهابات اللثة للحفاظ على أساسٍ صحي لأسنانك.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">من داخل المركز</span>
+      <h2 class="section-title">بيئةٌ نظيفة ومجهّزة تُشعرك بالطمأنينة</h2>
+      <svg class="arc" viewBox="0 0 64 14" aria-hidden="true"><path d="M2 12C14 3 50 3 62 12"/></svg>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-item tall reveal">
+        <img src="assets/room-green.jpg" alt="غرفة العلاج مجهزة بأحدث أجهزة الأشعة والتصوير" width="1100" height="825" loading="lazy">
+        <figcaption>غرفة علاجٍ مجهّزة بأحدث الأجهزة</figcaption>
+      </figure>
+      <figure class="gal-item reveal d1">
+        <img src="assets/room-warm.jpg" alt="كرسي أسنان وغرفة علاج بألوان دافئة" width="1100" height="825" loading="lazy">
+        <figcaption>وحدةُ علاجٍ مريحة</figcaption>
+      </figure>
+      <figure class="gal-item reveal d2">
+        <img src="assets/reception.jpg" alt="منطقة استقبال المركز" width="1100" height="825" loading="lazy">
+        <figcaption>استقبالٌ يرحّب بك</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOURS + LOCATION ============ -->
+<section class="section services" id="location">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">الموقع والأوقات</span>
+      <h2 class="section-title">قريبون منك في الجبيهة</h2>
+      <svg class="arc" viewBox="0 0 64 14" aria-hidden="true"><path d="M2 12C14 3 50 3 62 12"/></svg>
+    </div>
+    <div class="hl-grid">
+      <div class="hours-card reveal">
+        <h3>ساعات العمل</h3>
+        <p style="color:var(--brass-soft);margin-bottom:14px;font-size:.95rem">نستقبلك طوال أيام الأسبوع</p>
+        <div class="hours-row"><span>السبت – الخميس</span><b>٩:٠٠ ص – ٧:٠٠ م</b></div>
+        <div class="hours-row"><span>الجمعة</span><b>٩:٠٠ ص – ٧:٠٠ م</b></div>
+        <div class="addr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>شارع ياجوز 93، الجبيهة، إشارات المنهل - مجمع الأخوة - عمارة 95 - ط1، عمّان</span>
+        </div>
+      </div>
+      <div class="map-card reveal d1">
+        <iframe src="https://maps.google.com/maps?q=32.0293006,35.8696899&z=17&hl=ar&output=embed" title="موقع مركز الدكتورة سعاد أبو عزب على الخريطة" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-foot">
+          <p>افتح الخريطة للحصول على الاتجاهات</p>
+          <a class="btn btn-ghost" style="min-height:46px" href="https://maps.google.com/?cid=9648841629161709322&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11 22 2l-9 19-2-8-8-2Z"/></svg>
+            الاتجاهات
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / CTA ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap inner reveal">
+    <span class="eyebrow">احجز موعدك</span>
+    <h2>ابتسامتك تبدأ برسالة</h2>
+    <p>نستقبلك يوميًا من ٩ صباحًا حتى ٧ مساءً. راسلنا على واتساب أو اتصل بنا لحجز موعدك، وسنجد لك الوقت المناسب.</p>
+    <div class="contact-cta">
+      <a class="btn btn-wa" href="https://wa.me/962797655520" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.4-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+        احجز موعدك عبر واتساب
+      </a>
+      <a class="btn btn-ghost" href="tel:+962797655520">اتصل الآن</a>
+    </div>
+    <p class="phone-line">للحجز والاستفسار: <a href="tel:+962797655520" dir="ltr">+962 7 9765 5520</a></p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <circle cx="22" cy="22" r="21" stroke="#C9AE7E" stroke-width="1.4"/>
+          <path d="M22 11c-4.2 0-7 2.6-7 6.4 0 2.2 1 4 1.7 6.6.5 1.9.6 4.4 1.2 6.4.4 1.3.9 2.2 1.7 2.2.9 0 1-1.3 1.2-2.8.2-1.3.5-2.2 1.2-2.2s1 .9 1.2 2.2c.2 1.5.3 2.8 1.2 2.8.8 0 1.3-.9 1.7-2.2.6-2 .7-4.5 1.2-6.4.7-2.6 1.7-4.4 1.7-6.6 0-3.8-2.8-6.4-7-6.4Z" fill="#EAF0EA"/>
+          <path d="M13 15c2-2.4 5.2-3.6 9-3.6s7 1.2 9 3.6" stroke="#C9AE7E" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-txt">
+          <b>مركز الدكتورة سعاد أبو عزب</b>
+          <span style="color:#C9AE7E">للأسنان والزراعة · الجبيهة</span>
+        </span>
+      </a>
+      <nav class="footer-nav" aria-label="روابط الفوتر">
+        <a href="#about">عن المركز</a>
+        <a href="#services">الخدمات</a>
+        <a href="#gallery">معرض الصور</a>
+        <a href="#location">الموقع</a>
+        <a href="https://wa.me/962797655520" target="_blank" rel="noopener">واتساب</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 مركز الدكتورة سعاد أبو عزب للأسنان والزراعة — شارع ياجوز 93، الجبيهة، عمّان.</span>
+      <span>Demo by <a href="https://www.aro.solutions" target="_blank" rel="noopener">ARO Solutions</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/962797655520" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.4-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+</a>
+
+<script>
+(function(){
+  // Sticky header condense
+  var header=document.getElementById('header');
+  var onScroll=function(){ header.classList.toggle('scrolled', window.scrollY>16); };
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  // Mobile menu
+  var mb=document.getElementById('menuBtn'), mm=document.getElementById('mobileMenu');
+  mb.addEventListener('click',function(){
+    var open=mm.classList.toggle('open');
+    mb.setAttribute('aria-expanded',open);
+  });
+  mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mm.classList.remove('open');mb.setAttribute('aria-expanded',false);});});
+
+  // Scroll reveal
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    els.forEach(function(e){e.classList.add('in');});
+  } else {
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
+    },{threshold:.14, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  }
+})();
+</script>
+</body>
+</html>
